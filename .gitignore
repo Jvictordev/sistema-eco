@@ -1,0 +1,80 @@
+# =====================================
+# Django Backend .gitignore
+# =====================================
+
+# Ambiente virtual (venv)
+venv/
+env/
+ENV/
+.venv/
+.virtualenv/
+
+# Dependências Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de log e cache
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+*.db
+
+# Configurações locais
+*.env
+.env
+.env.local
+.env.development
+.env.production
+
+# Pastas de build e distribuição
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Arquivos temporários do sistema e do editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testes / Cobertura
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.coverage.*
+
+# Documentação / CI
+docs/_build/
+site/
+
+# Migrations geradas (opcional — remova se quiser versionar)
+# Se quiser subir as migrações, comente a linha abaixo
+**/migrations/
+!**/migrations/__init__.py
+
+# Arquivos específicos de containers (opcional)
+docker-compose.override.yml
+
+# Arquivos de cache de templates e estáticos
+staticfiles/
+media/
+tmp/

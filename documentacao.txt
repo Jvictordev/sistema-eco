@@ -1,0 +1,4 @@
+1. Se caso estiver dando erro para migracao inicial faca nessa sequencia >> Mesa(retire o campo proprietario) >> estoque >> cliente >> order_pedido >> py manage.py makemigrations >> py manage.py migrate.
+
+2. apos a migracao crie um proprietario e adicione o campo proprietario em Apartamento que esta no app loja!
+
